@@ -1,0 +1,8 @@
+uploads/*
+documents/*
+indexes/*
+memory/*
+!uploads/.gitkeep
+!documents/.gitkeep
+!indexes/.gitkeep
+!memory/.gitkeep

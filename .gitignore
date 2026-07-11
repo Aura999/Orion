@@ -1,0 +1,51 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontEnd/.env.example
+backend/.env
+frontEnd/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Node / frontend
+node_modules/
+frontEnd/node_modules/
+frontEnd/dist/
+npm-debug.log*
+
+# Logs
+*.log
+backend/server.log
+backend/server.err.log
+backend/server.out.log
+
+# Local runtime storage
+backend/storage/uploads/*
+backend/storage/documents/*
+backend/storage/indexes/*
+backend/storage/memory/*
+backend/storage/evaluations/*
+backend/storage/exports/*
+backend/images/*
+
+# Keep storage folders trackable
+!backend/storage/**/.gitkeep
+!backend/images/.gitkeep
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated blog/content outputs
+backend/*.md
+!backend/README.md
